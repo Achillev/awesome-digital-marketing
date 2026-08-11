@@ -109,6 +109,7 @@ __Artificial Intelligence__ enables digital marketers to work smarter, faster, a
 - [PromptPerfect](https://promptperfect.jina.ai/) - A cutting-edge tool designed to streamline prompt engineering by automatically optimizing your prompts for ChatGPT, GPT-3.5, DALL-E 2, StableDiffusion and MidJourney.
 
 ### AI Guides & Resources
+- [AI Showreel](https://ai-showreel.com/) - An independent, evidence-graded index of 230+ proven AI marketing deployments by major brands, each case sourced, dated, and rated on a public A/B/C/D evidence scale (plus a live "graveyard" of failed deployments).
 - [GPTE](https://gpte.ai/) - Discover the latest tools and trends in AI.
 - [Learn Prompting](https://learnprompting.org/) - Learn how to use ChatGPT and other AI tools to accomplish your goals using our free and open source curriculum, designed for all skill levels!
 - [Prompt Engineering Daily](https://www.neatprompts.com/) - Sharing how to leverage AI prompts and tools to become a marketing and productivity machine at work. They have a fantastic newsletter.
